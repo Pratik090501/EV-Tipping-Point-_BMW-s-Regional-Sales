@@ -1,4 +1,4 @@
-# 🚗 The EV Tipping Point — Decoding BMW's Regional Sales Shift (2010-2024)
+# 🚗 The EV Tipping Point - Decoding BMW's Regional Sales Shift (2010-2024)
 
 > An analysis of 50,000 BMW sales records (2010–2024) examining how the global shift toward Electric and Hybrid vehicles is reshaping regional sales success and what actually predicts a high performing configuration in this changing landscape.
 
@@ -50,11 +50,11 @@ Before any analysis, the dataset was audited for:
 
 ### Part 1 — EV Adoption Tipping Points by Region
 
-Calculated the combined Electric + Hybrid market share per region per year, and identified the **tipping point year** — the first year each region crossed 20% EV+Hybrid share. This reveals which markets are leading the transition and which are lagging.
+Calculated the combined Electric + Hybrid market share per region per year, and identified the **tipping point year** the first year each region crossed 20% EV+Hybrid share. This reveals which markets are leading the transition and which are lagging.
 
 ### Part 2 — What Drives a "High" Sales Classification?
 
-Built a **Random Forest classifier** to predict Sales_Classification (High/Low) using all available vehicle and market features. Extracted feature importances to quantify which factors — Region, Fuel_Type, Price, Engine Size, Transmission — actually drive commercial success, moving beyond assumption into evidence.
+Built a **Random Forest classifier** to predict Sales_Classification (High/Low) using all available vehicle and market features. Extracted feature importances to quantify which factors Region, Fuel_Type, Price, Engine Size, Transmission actually drive commercial success, moving beyond assumption into evidence.
 
 ### Part 3 — Connecting the Narrative
 
@@ -62,7 +62,7 @@ Cross-tabulated Fuel_Type against Sales_Classification to test directly: **are E
 
 ### Part 4 — Regional Strategic Summary
 
-Produced a region-by-region summary table — average price, average engine size, dominant fuel type, and percentage of high-sales-classified vehicles — providing a strategic snapshot for prioritising regional investment.
+Produced a region-by-region summary table average price, average engine size, dominant fuel type, and percentage of high sales classified vehicles providing a strategic snapshot for prioritising regional investment.
 
 ---
 
@@ -71,11 +71,11 @@ Produced a region-by-region summary table — average price, average engine size
 ```
 Raw BMW Sales Data (50,000 records, 2010-2024)
         ↓
-Data Quality Audit — nulls, duplicates, outliers, logical consistency
+Data Quality Audit nulls, duplicates, outliers, logical consistency
         ↓
-EV + Hybrid Share Calculation — by Region by Year
+EV + Hybrid Share Calculation by Region by Year
         ↓
-Tipping Point Identification — first year crossing 20% EV+Hybrid share
+Tipping Point Identification - first year crossing 20% EV+Hybrid share
         ↓
 Feature Encoding — categorical variables prepared for modelling
         ↓
@@ -146,17 +146,16 @@ df = pd.read_csv("data/BMW_sales_data_2010_2024.csv")
 | ✅ EV Adoption Trajectory | Identified the year each region crossed the 20% Electric+Hybrid share threshold |
 | ✅ Sales Drivers | Random Forest feature importance reveals which factors most predict "High" sales classification |
 | ✅ EV–Sales Link | Cross-tabulation shows whether EV/Hybrid vehicles over- or under-perform on sales classification relative to traditional fuel types |
-| ✅ Regional Strategy | Ranked regional summary table identifies where dominant fuel type, pricing, and sales success align — and where they don't |
+| ✅ Regional Strategy | Ranked regional summary table identifies where dominant fuel type, pricing, and sales success align and where they don't |
 
 *(Run the notebooks to populate specific percentages and rankings from the live dataset)*
-
 ---
 
 ## 💡 Business Impact
 
-- Provides a **data-driven view of EV transition pace** by region — informing where infrastructure and marketing investment should be prioritised
+- Provides a **data-driven view of EV transition pace** by region informing where infrastructure and marketing investment should be prioritised
 - Quantifies **what actually drives sales success**, replacing assumption-based strategy with evidence
-- Connects **adoption trends to commercial outcomes** — answering whether the EV shift is a sales opportunity or still a market education challenge in each region
+- Connects **adoption trends to commercial outcomes** answering whether the EV shift is a sales opportunity or still a market education challenge in each region
 - Output format (regional summary table) is directly usable by **market strategy and product planning teams**
 
 ---
